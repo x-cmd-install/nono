@@ -32,43 +32,43 @@ Total: **256,472** lines of code across **397** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.82.0` (2026-11-14)
-- **Last commit**: 2026-12-02
+- **Latest**: `v0.83.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 5,186 · **Forks**: 350 · **Open issues**: 1,008 · **Contributors**: 116
+- **Stars**: 5,211 · **Forks**: 350 · **Open issues**: 1,010 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 114 · **Merged PRs**: 1138 · **Open PRs**: 58 · **Closed issues**: 752 · **Open issues**: 256 · **Commits**: 1978
+- **Releases**: 115 · **Merged PRs**: 1140 · **Open PRs**: 59 · **Closed issues**: 752 · **Open issues**: 258 · **Commits**: 1980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 69 | 7 | 25 | 38 | 74 |
-| last60d | 2026-10-03 | 3 | 160 | 20 | 57 | 96 | 165 |
-| 90d | 2026-09-03 | 7 | 267 | 37 | 132 | 151 | 283 |
-| last180d | 2026-06-05 | 25 | 613 | 50 | 352 | 216 | 634 |
-| 360d | 2025-12-07 | 100 | 1138 | 58 | 752 | 256 | 1615 |
-| last720d | 2024-12-12 | 100 | 1138 | 58 | 752 | 256 | 1978 |
+| 30d | 2026-11-04 | 2 | 65 | 8 | 22 | 33 | 76 |
+| last60d | 2026-10-05 | 4 | 156 | 21 | 52 | 96 | 167 |
+| 90d | 2026-09-05 | 8 | 267 | 38 | 129 | 148 | 285 |
+| last180d | 2026-06-07 | 25 | 613 | 51 | 350 | 218 | 636 |
+| 360d | 2025-12-09 | 100 | 1140 | 59 | 752 | 258 | 1617 |
+| last720d | 2024-12-14 | 100 | 1140 | 59 | 752 | 258 | 1980 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nono-cli-0.82.0-1.aarch64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-cli-0.82.0-1.aarch64.rpm) | 12.5 MiB | `runtime/rpm/aarch64` |
-| [nono-cli-0.82.0-1.x86_64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-cli-0.82.0-1.x86_64.rpm) | 13.6 MiB | `runtime/rpm/x86_64` |
-| [nono-cli_0.82.0_amd64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-cli_0.82.0_amd64.deb) | 9.1 MiB | `runtime/deb/amd64` |
-| [nono-cli_0.82.0_arm64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-cli_0.82.0_arm64.deb) | 7.8 MiB | `runtime/deb/arm64` |
-| [nono-v0.82.0-aarch64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-v0.82.0-aarch64-apple-darwin.tar.gz) | 10.6 MiB | `native/darwin/arm64` |
-| [nono-v0.82.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-v0.82.0-aarch64-unknown-linux-gnu.tar.gz) | 12.5 MiB | `native/linux/arm64/glibc` |
-| [nono-v0.82.0-x86_64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-v0.82.0-x86_64-apple-darwin.tar.gz) | 12.2 MiB | `native/darwin/x64` |
-| [nono-v0.82.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-v0.82.0-x86_64-unknown-linux-gnu.tar.gz) | 13.7 MiB | `native/linux/x64/glibc` |
-| [nono-v0.82.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/nono-v0.82.0-x86_64-unknown-linux-musl.tar.gz) | 13.8 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS.txt](https://github.com/nolabs-ai/nono/releases/download/v0.82.0/SHA256SUMS.txt) | 923 B | `other` |
+| [nono-cli-0.83.0-1.aarch64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli-0.83.0-1.aarch64.rpm) | 12.8 MiB | `runtime/rpm/aarch64` |
+| [nono-cli-0.83.0-1.x86_64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli-0.83.0-1.x86_64.rpm) | 13.8 MiB | `runtime/rpm/x86_64` |
+| [nono-cli_0.83.0_amd64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_amd64.deb) | 9.3 MiB | `runtime/deb/amd64` |
+| [nono-cli_0.83.0_arm64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_arm64.deb) | 8.0 MiB | `runtime/deb/arm64` |
+| [nono-v0.83.0-aarch64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-apple-darwin.tar.gz) | 10.8 MiB | `native/darwin/arm64` |
+| [nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz) | 12.8 MiB | `native/linux/arm64/glibc` |
+| [nono-v0.83.0-x86_64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-apple-darwin.tar.gz) | 12.3 MiB | `native/darwin/x64` |
+| [nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz) | 13.9 MiB | `native/linux/x64/glibc` |
+| [nono-v0.83.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-musl.tar.gz) | 14.0 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS.txt](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/SHA256SUMS.txt) | 923 B | `other` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for nono lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:45:10Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:07:10Z._
