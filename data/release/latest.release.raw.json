@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 14458495,
       "digest": "sha256:e556914902f6ed26d092cb663f23eef0ca4ee1c8d26fb058eda87664d6498d9d",
-      "download_count": 12,
+      "download_count": 16,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli-0.83.0-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9746264,
       "digest": "sha256:7ac205b9ea0fcdfefb2b1bb551fbb032750c5587254ffa2994045384b664fadb",
-      "download_count": 112,
+      "download_count": 257,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8381836,
       "digest": "sha256:704dca1989f82fbbbf6388e90ded8d11c5cdb04b94cb6f47f295dd8dc7950f67",
-      "download_count": 10,
+      "download_count": 27,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_arm64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11320958,
       "digest": "sha256:7a9f09e9384fa8cbb3cf557d3d085791f97e6e83271fc71f92361b16bf50075a",
-      "download_count": 36,
+      "download_count": 146,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-apple-darwin.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13376371,
       "digest": "sha256:32916356a4c3a4d73a0ebe49586fddab0e8bd9d09652add359785ea02da5bed2",
-      "download_count": 30,
+      "download_count": 100,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12925966,
       "digest": "sha256:3d3978442b11b2d027e7cd59c602aa65fe3f525236eaad5c2ea858bb4b856bde",
-      "download_count": 8,
+      "download_count": 20,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:41Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 14538908,
       "digest": "sha256:e3e659589a8cfc7676d228c7e0657288f86c8cee83dce3947c7debeccce45aab",
-      "download_count": 175,
+      "download_count": 551,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:41Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14685747,
       "digest": "sha256:cce164ee4f527eaf6e1d81dcabbc949a19deaedd4d08c37b2aeb781a9615119d",
-      "download_count": 30,
+      "download_count": 101,
       "created_at": "2026-12-03T13:01:40Z",
       "updated_at": "2026-12-03T13:01:41Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 923,
       "digest": "sha256:5112d58620c463cab36e4628a12bf4e854fabe5fb68c25c819160360c56c8808",
-      "download_count": 177,
+      "download_count": 566,
       "created_at": "2026-12-03T13:01:39Z",
       "updated_at": "2026-12-03T13:01:40Z",
       "browser_download_url": "https://github.com/nolabs-ai/nono/releases/download/v0.83.0/SHA256SUMS.txt"
