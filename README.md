@@ -14,11 +14,11 @@ x install nono
 
 ## Code insight
 
-Total: **256,472** lines of code across **397** files in the top 5 languages.
+Total: **256,548** lines of code across **397** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 240,276 | 11,156 | 22,448 | 293 |
+| Rust | 240,351 | 11,156 | 22,449 | 293 |
 | Json | 6,599 | 0 | 0 | 26 |
 | Sh | 6,009 | 1,297 | 1,537 | 48 |
 | Yaml | 1,415 | 108 | 169 | 22 |
@@ -33,27 +33,27 @@ Total: **256,472** lines of code across **397** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.83.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-08
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 5,242 · **Forks**: 351 · **Open issues**: 1,018 · **Contributors**: 116
+- **Stars**: 5,265 · **Forks**: 354 · **Open issues**: 1,022 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 1140 · **Open PRs**: 60 · **Closed issues**: 752 · **Open issues**: 266 · **Commits**: 1980
+- **Releases**: 115 · **Merged PRs**: 1147 · **Open PRs**: 65 · **Closed issues**: 752 · **Open issues**: 270 · **Commits**: 1987
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 58 | 10 | 18 | 39 | 52 |
-| last60d | 2026-10-07 | 4 | 154 | 21 | 50 | 101 | 145 |
-| 90d | 2026-09-07 | 8 | 252 | 40 | 122 | 152 | 251 |
-| last180d | 2026-06-09 | 24 | 605 | 52 | 338 | 225 | 606 |
-| 360d | 2025-12-11 | 100 | 1140 | 60 | 752 | 266 | 1617 |
-| last720d | 2024-12-16 | 100 | 1140 | 60 | 752 | 266 | 1980 |
+| 30d | 2026-11-08 | 2 | 65 | 15 | 17 | 40 | 59 |
+| last60d | 2026-10-09 | 4 | 160 | 25 | 49 | 94 | 152 |
+| 90d | 2026-09-09 | 8 | 250 | 45 | 114 | 151 | 258 |
+| last180d | 2026-06-11 | 24 | 607 | 56 | 335 | 228 | 613 |
+| 360d | 2025-12-13 | 100 | 1147 | 65 | 752 | 270 | 1624 |
+| last720d | 2024-12-18 | 100 | 1147 | 65 | 752 | 270 | 1987 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nono lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:10:23Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:15:04Z._
