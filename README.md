@@ -14,13 +14,13 @@ x install nono
 
 ## Code insight
 
-Total: **259,556** lines of code across **399** files in the top 5 languages.
+Total: **264,114** lines of code across **405** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 243,354 | 11,333 | 22,607 | 295 |
+| Rust | 247,877 | 11,394 | 22,941 | 301 |
 | Json | 6,604 | 0 | 0 | 26 |
-| Sh | 6,009 | 1,297 | 1,537 | 48 |
+| Sh | 6,020 | 1,297 | 1,537 | 48 |
 | Yaml | 1,415 | 108 | 169 | 22 |
 | Python | 1,228 | 24 | 195 | 8 |
 
@@ -32,43 +32,43 @@ Total: **259,556** lines of code across **399** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.83.0` (2026-12-03)
-- **Last commit**: 2026-12-14
+- **Latest**: `v0.84.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 5,348 · **Forks**: 364 · **Open issues**: 1,034 · **Contributors**: 119
+- **Stars**: 5,361 · **Forks**: 364 · **Open issues**: 1,035 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 1159 · **Open PRs**: 76 · **Closed issues**: 756 · **Open issues**: 278 · **Commits**: 1999
+- **Releases**: 116 · **Merged PRs**: 1170 · **Open PRs**: 69 · **Closed issues**: 756 · **Open issues**: 279 · **Commits**: 2010
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 63 | 25 | 14 | 40 | 52 |
-| last60d | 2026-10-16 | 3 | 138 | 34 | 47 | 92 | 140 |
-| 90d | 2026-09-16 | 6 | 230 | 51 | 91 | 140 | 235 |
-| last180d | 2026-06-18 | 23 | 577 | 67 | 317 | 232 | 588 |
-| 360d | 2025-12-20 | 100 | 1159 | 76 | 756 | 278 | 1636 |
-| last720d | 2024-12-25 | 100 | 1159 | 76 | 756 | 278 | 1999 |
+| 30d | 2026-11-16 | 2 | 67 | 17 | 13 | 39 | 63 |
+| last60d | 2026-10-17 | 4 | 147 | 27 | 45 | 93 | 151 |
+| 90d | 2026-09-17 | 6 | 235 | 44 | 89 | 139 | 246 |
+| last180d | 2026-06-19 | 23 | 582 | 60 | 310 | 233 | 599 |
+| 360d | 2025-12-21 | 100 | 1170 | 69 | 756 | 279 | 1647 |
+| last720d | 2024-12-26 | 100 | 1170 | 69 | 756 | 279 | 2010 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nono-cli-0.83.0-1.aarch64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli-0.83.0-1.aarch64.rpm) | 12.8 MiB | `runtime/rpm/aarch64` |
-| [nono-cli-0.83.0-1.x86_64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli-0.83.0-1.x86_64.rpm) | 13.8 MiB | `runtime/rpm/x86_64` |
-| [nono-cli_0.83.0_amd64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_amd64.deb) | 9.3 MiB | `runtime/deb/amd64` |
-| [nono-cli_0.83.0_arm64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-cli_0.83.0_arm64.deb) | 8.0 MiB | `runtime/deb/arm64` |
-| [nono-v0.83.0-aarch64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-apple-darwin.tar.gz) | 10.8 MiB | `native/darwin/arm64` |
-| [nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-aarch64-unknown-linux-gnu.tar.gz) | 12.8 MiB | `native/linux/arm64/glibc` |
-| [nono-v0.83.0-x86_64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-apple-darwin.tar.gz) | 12.3 MiB | `native/darwin/x64` |
-| [nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-gnu.tar.gz) | 13.9 MiB | `native/linux/x64/glibc` |
-| [nono-v0.83.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/nono-v0.83.0-x86_64-unknown-linux-musl.tar.gz) | 14.0 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS.txt](https://github.com/nolabs-ai/nono/releases/download/v0.83.0/SHA256SUMS.txt) | 923 B | `other` |
+| [nono-cli-0.84.0-1.aarch64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-cli-0.84.0-1.aarch64.rpm) | 13.2 MiB | `runtime/rpm/aarch64` |
+| [nono-cli-0.84.0-1.x86_64.rpm](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-cli-0.84.0-1.x86_64.rpm) | 14.3 MiB | `runtime/rpm/x86_64` |
+| [nono-cli_0.84.0_amd64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-cli_0.84.0_amd64.deb) | 9.7 MiB | `runtime/deb/amd64` |
+| [nono-cli_0.84.0_arm64.deb](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-cli_0.84.0_arm64.deb) | 8.2 MiB | `runtime/deb/arm64` |
+| [nono-v0.84.0-aarch64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-v0.84.0-aarch64-apple-darwin.tar.gz) | 11.1 MiB | `native/darwin/arm64` |
+| [nono-v0.84.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-v0.84.0-aarch64-unknown-linux-gnu.tar.gz) | 13.2 MiB | `native/linux/arm64/glibc` |
+| [nono-v0.84.0-x86_64-apple-darwin.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-v0.84.0-x86_64-apple-darwin.tar.gz) | 12.7 MiB | `native/darwin/x64` |
+| [nono-v0.84.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-v0.84.0-x86_64-unknown-linux-gnu.tar.gz) | 14.4 MiB | `native/linux/x64/glibc` |
+| [nono-v0.84.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/nono-v0.84.0-x86_64-unknown-linux-musl.tar.gz) | 14.5 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS.txt](https://github.com/nolabs-ai/nono/releases/download/v0.84.0/SHA256SUMS.txt) | 923 B | `other` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for nono lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:22:35Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:02:52Z._
