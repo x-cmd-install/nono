@@ -38,22 +38,22 @@ Total: **264,262** lines of code across **405** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,676 · **Forks**: 383 · **Open issues**: 1,053 · **Contributors**: 119
+- **Stars**: 5,688 · **Forks**: 385 · **Open issues**: 1,054 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 1175 · **Open PRs**: 87 · **Closed issues**: 756 · **Open issues**: 297 · **Commits**: 2015
+- **Releases**: 116 · **Merged PRs**: 1175 · **Open PRs**: 90 · **Closed issues**: 756 · **Open issues**: 298 · **Commits**: 2015
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 37 | 30 | 2 | 43 | 35 |
-| last60d | 2026-11-02 | 3 | 106 | 37 | 29 | 79 | 113 |
-| 90d | 2026-10-03 | 5 | 197 | 50 | 61 | 137 | 206 |
-| last180d | 2026-07-05 | 19 | 514 | 78 | 268 | 247 | 515 |
-| 360d | 2026-01-06 | 100 | 1175 | 87 | 756 | 297 | 1652 |
-| last720d | 2025-01-11 | 100 | 1175 | 87 | 756 | 297 | 2015 |
+| 30d | 2026-12-03 | 2 | 34 | 33 | 2 | 42 | 35 |
+| last60d | 2026-11-03 | 3 | 100 | 40 | 26 | 75 | 113 |
+| 90d | 2026-10-04 | 5 | 196 | 53 | 60 | 137 | 206 |
+| last180d | 2026-07-06 | 19 | 497 | 81 | 264 | 247 | 515 |
+| 360d | 2026-01-07 | 100 | 1175 | 90 | 756 | 298 | 1652 |
+| last720d | 2025-01-12 | 100 | 1175 | 90 | 756 | 298 | 2015 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for nono lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:57Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:11:57Z._
